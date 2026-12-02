@@ -1,0 +1,16 @@
+{
+  "name": "@speechline/sdk",
+  "version": "2612.0.0",
+  "description": "Speechline's API: transcription, translation and speech, live and from files",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": ["index.js", "lib/", "README.md", "LICENSE"],
+  "engines": {"node": ">=22"},
+  "homepage": "https://www.speechline.ai/docs",
+  "repository": {"type": "git", "url": "git+https://github.com/speechline-dev/speechline-js.git"},
+  "publishConfig": {"registry": "https://pkg.speechline.ai/npm/"},
+  "keywords": ["speech", "transcription", "translation", "text-to-speech", "asr", "tts"]
+}
